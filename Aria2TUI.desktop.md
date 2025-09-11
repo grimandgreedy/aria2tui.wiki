@@ -1,4 +1,4 @@
-Copy this and plance this in /usr/share/applications/aria2tui.desktop
+If you want to be able to open aria2tui from your applications menu you can copy this and place this in `/usr/share/applications/` and save it as `aria2tui.desktop`
 
 ```
 [Desktop Entry]
