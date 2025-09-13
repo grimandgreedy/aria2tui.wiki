@@ -7,8 +7,8 @@ Create `aria2tui_link_handler.desktop` and place it in `/usr/share/applications`
 Name=Aria2TUI Link Handler
 Comment=TUI client for Aria2c download manager.
 Terminal=false
-# Exec=/home/user/venv/bin/python -m aria2tui --add_download %u
-Exec=aria2tui --add_download %u
+# Exec=/home/user/venv/bin/python -m aria2tui --add_download_bg %u
+Exec=aria2tui --add_download_bg %u
 Type=Application
 MimeType=x-scheme-handler/magnet;
 Keywords=Network;Download;aria2c;torrent;magnet
