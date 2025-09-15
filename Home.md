@@ -1,6 +1,6 @@
 Aria2TUI How-tos:
 
- - [Torrent Management](Torrent%20Management.md)
- - [Create a .desktop file](/Aria2TUI.desktop.md) so aria2tui can be started from your application launcher
- - [Make Aria2TUI the default magnet link opener](/Default%20Magnet%20Link%20Opener.md) so that when you open a magnet link from your browser it will pass it to aria2c through aria2tui.
+ - [Torrent Management](https://github.com/grimandgreedy/aria2tui/wiki/Torrent-Management)
+ - [Create a .desktop file](https://github.com/grimandgreedy/aria2tui/wiki/Aria2TUI-Application-Launcher) so aria2tui can be started from your application launcher
+ - [Make Aria2TUI the default magnet link opener](https://github.com/grimandgreedy/aria2tui/wiki/Default-Magnet-Link-Opener) so that when you open a magnet link from your browser it will pass it to aria2c through aria2tui.
 
