@@ -1,5 +1,3 @@
-# Torrent Management
-
 ## Adding Torrents
 To add torrents to aria2c via aria2tui you can either:
 
@@ -12,7 +10,7 @@ magnet:?xt=urn:btih:...
 /home/user/file.torrent
 ```
 
- - You can select "Add Torrents (file picker)" from the main menu and select torrent files using yazi.
+ - Select "Add Torrents (file picker)" from the main menu and select torrent files using `yazi`.
 
 ## Viewing torrent files
 
