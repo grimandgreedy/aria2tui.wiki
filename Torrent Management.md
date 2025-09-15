@@ -1,7 +1,7 @@
 ## Adding Torrents
-To add torrents to aria2c via aria2tui you can either:
+To add torrents to aria2c via aria2tui you can do either of the following...
 
-  - Select "Add Download Tasks" from the main menu and then add magnet links on separate lines--just as you do with urls; or you can add the paths to torrent files on your system; or,
+  - Select "Add Download Tasks" from the main menu and then insert magnet links and/or paths to torrent files on your system.
 
 ```
 magnet:?xt=urn:btih:...
@@ -12,9 +12,9 @@ magnet:?xt=urn:btih:...
 
  - Select "Add Torrents (file picker)" from the main menu and select torrent files using `yazi`.
 
-## Viewing torrent files
+## Inspecting torrent files
 
-From the DL Files Info pane (press ' to open the pane, " to cycle through available panes) you can the torrent files. The files which are to be downloaded are prefixed with [*] and those that are to be skipped are prefixed with [ ].
+From the DL Files Info pane (press ' to open the pane, " to cycle through available panes) you can see a listing of the torrent files. The files which are to be downloaded are prefixed with [*] and those that are to be skipped are prefixed with [ ].
 
 To see the full listing of files you can select the download task and then choose "DL Info: Files" from the operations menu.
 
@@ -40,7 +40,7 @@ Aria2c can delete those partially downloaded files automatically if you set `bt-
 
 **Caution**: Torrent files that are renamed will be started anew.
 
-To skip files from a torrent you can do the following:
+To skip certain files from being downloaded you can do the following:
 
  1. Once the torrent has been added, select it from the list and hit return
  2. Select "Modify torrent files" from the operations menu
