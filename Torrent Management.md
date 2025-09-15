@@ -4,6 +4,14 @@
 To add torrents to aria2c via aria2tui you can either:
 
   - Select "Add Download Tasks" from the main menu and then add magnet links on separate lines--just as you do with urls; or you can add the paths to torrent files on your system; or,
+
+```
+magnet:?xt=urn:btih:...
+magnet:?xt=urn:btih:...
+    dir=/home/user/Books/
+/home/user/file.torrent
+```
+
  - You can select "Add Torrents (file picker)" from the main menu and select torrent files using yazi.
 
 ## Viewing torrent files
