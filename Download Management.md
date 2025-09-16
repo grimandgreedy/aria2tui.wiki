@@ -21,7 +21,7 @@ These are my go-to aria2c extensions for adding downloads from a browser:
 
 **Firefox**
  - Aria2 Integration [store](https://addons.mozilla.org/en-US/firefox/addon/aria2-extension/) [github](https://github.com/baptistecdr/aria2-extensions)
- - Aria2 Download Manager [store](https://addons.mozilla.org/en-US/firefox/addon/aria2-integration/) [github](https://github.com/RossWang/Aria2-Integration) - no relation to the above
+ - Aria2 Download Manager [store](https://addons.mozilla.org/en-US/firefox/addon/aria2-integration/) [github](https://github.com/RossWang/Aria2-Integration)
 
 **Chrome**
  - Aria2 Integration [store](https://chromewebstore.google.com/detail/aria2-integration/hnenidncmoeebipinjdfniagjnfjbapi) [github](https://github.com/baptistecdr/aria2-extensions)
