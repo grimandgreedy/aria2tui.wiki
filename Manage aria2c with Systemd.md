@@ -19,8 +19,8 @@ If you have multiple daemons I recommend creating service files for each.
 ## Use the service files in your aria2tui config.toml
 
 ```
-startupcmds = ["systemctl --user start aria2d.service"]
-restartcmds = ["systemctl --user restart aria2d.service", "notify-send 'Aria2c has been restarted.'"]
+startup_commands = ["systemctl --user start aria2d.service"]
+restart_commands = ["systemctl --user restart aria2d.service", "notify-send 'Aria2c has been restarted.'"]
 ```
 
 

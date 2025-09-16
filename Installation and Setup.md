@@ -1,4 +1,7 @@
-Install aria2tui using pip:
+## Recommended Installation
+
+Install aria2tui using pip
+
 ```bash
 python -m pip install aria2tui
 ```
@@ -19,13 +22,13 @@ token = "1234"
 url = "http://localhost"
 
 # Used for starting and restarting.
-startupcmds = ["aria2c"]
-restartcmds = ["pkill aria2c && sleep 1 && aria2c"]
-# startupcmds = ["systemctl --user start aria2d.service"]
-# restartcmds = ["systemctl --user restart aria2d.service", "notify-send 'Aria2c has been restarted.'"]
+startup_commands = ["aria2c"]
+restart_commands = ["pkill aria2c && sleep 1 && aria2c"]
+# startup_commands = ["systemctl --user start aria2d.service"]
+# restart_commands = ["systemctl --user restart aria2d.service", "notify-send 'Aria2c has been restarted.'"]
 
 # Used when "Edit Config" option is chosen in the main menu
-ariaconfigpath = "~/.config/aria2/aria2.conf"
+aria2_config_path = "~/.config/aria2/aria2.conf"
 
 # File managers 
 ## terminal_file_manager will open in the same terminal as Aria2TUI in a blocking fashion;
@@ -83,4 +86,26 @@ If you wish to use it regularly, then it may be useful to add aliases to your ~/
 alias a2="python /path/to/aria2tui/aria2tui.py"
 alias a2t="ARIA2TUI_CONFIG_PATH=/path/to/config/aria2c_torrents.toml aria2tui"
 alias a2n="ARIA2TUI_CONFIG_PATH=/path/to/config/aria_on_home_server_config.toml aria2tui"
+```
+
+
+
+## Other installation options
+
+### Clone repo and install using pip in editable mode
+
+Clone rep
+```bash
+git clone https://github.com/grimandgreedy/Aria2TUI
+```
+
+Copy config and edit it accordingly:
+```bash
+mkdir ~/.config/aria2tui &&
+cp Aria2TUI/src/aria2tui/data/config.toml ~/.config/aria2tui
+```
+
+
+```bash
+python -m pip install -e ./aria2tui
 ```

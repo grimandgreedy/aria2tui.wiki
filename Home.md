@@ -11,4 +11,3 @@
  - [Create a .desktop file](https://github.com/grimandgreedy/aria2tui/wiki/Aria2TUI-Application-Launcher) so aria2tui can be started from your application launcher
  - [Make Aria2TUI the default magnet link opener](https://github.com/grimandgreedy/aria2tui/wiki/Default-Magnet-Link-Opener) so that when you open a magnet link from your browser it will pass it to aria2c through aria2tui.
  - [Manage Aria2c daemons with systemd](https://github.com/grimandgreedy/Manage-aria2c-with-Systemd.md).
-
