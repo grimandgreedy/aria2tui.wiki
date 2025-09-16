@@ -1,6 +1,8 @@
 ## Adding downloads
 
-To add downloads simply go to the main menu and select "Add Download Tasks". You can add any links you wish to download with any options (key-value pairs separated by =) indented beneath. The filename can either be the indented beneath with no key or it can be specified with the key out (out=filename.txt)
+To add downloads simply go to the main menu and select "Add Download Tasks". You can add any links you wish to download with any options (key-value pairs separated by =) indented beneath.
+
+**Note**: The filename can either be given directly below the link with no key (but still indented) or it can be explicitly specified with the key 'out' (`    out=filename.txt`).
 
 
 ```
