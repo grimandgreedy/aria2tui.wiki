@@ -12,6 +12,9 @@ magnet:?xt=urn:btih:...
 
  - Select "Add Torrents (file picker)" from the main menu and select torrent files using `yazi`.
 
+
+**See also**: [Making Aria2c the Default Magnet Link Opener](https://github.com/grimandgreedy/aria2tui/wiki/Default-Magnet-Link-Opener).
+
 ## Inspecting torrent files
 
 From the DL Files Info pane (press ' to open the pane, " to cycle through available panes) you can see a listing of the torrent files. The files which are to be downloaded are prefixed with [*] and those that are to be skipped are prefixed with [ ].
@@ -51,3 +54,5 @@ To skip certain files from being downloaded you can do the following:
  6. When you open the Files Info pane you should see the modified file names.
 
  **Note**: You cannot change the options for a completed download task. If you want to download a skipped file then you will need to re-add the torrent.
+
+

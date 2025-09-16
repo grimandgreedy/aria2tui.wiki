@@ -1,6 +1,6 @@
 ## Set Aria2TUI as the default magnet link opener
 
-Create `aria2tui_link_handler.desktop` and place it in `/usr/share/applications`.
+Create `aria2tui_link_handler.desktop` and place it in `/usr/share/applications`: `sudo nvim /usr/share/applications/aria2tui_link_handler.desktop`.
 
 ```
 [Desktop Entry]

@@ -33,7 +33,7 @@ The download options can be set when the download is added with indented key-val
 
 When you wish to set the same options for multiple downloads it is often easier to add the downloads and then change them all at once.
 
-Select the downloads for which you wish to change the options and hit return to go to the operations menu. You can either change the options in a Picker by changing the values for the given keys or you can change them in nvim by adding key-value pairs. Furthermore, you can change the options for each selected download task--i.e., you will set the options n times for n downloads--, or you can change the options for all selected tasks--i.e., you set the options once and they are applied to all selected download tasks.
+Select the downloads for which you wish to change the options and hit return to go to the operations menu. You can either change the options in a Picker by changing the values for the given keys or you can change them in nvim by adding key-value pairs. Furthermore, you can change the options for each selected download task--i.e., you will set the options `n` times for `n` downloads--, or you can change the options for all selected tasks--i.e., you set the options once and they are applied to all selected download tasks.
 
 ### Changing the download directory
  1. Select the downloads for which you wish to alter the download directory and hit enter
@@ -41,7 +41,7 @@ Select the downloads for which you wish to change the options and hit return to 
  3. Type "f" to filter and then type "dir" and hit return
  4. Hit 'e' to edit the dir and set it to whatever you wish.
  5. Press return to submit your changes.
- 6. When you return to the downloads page you should see that the output directory has been changed for all that you selected.
+ 6. When you return to the downloads page you should see that the output directory has been changed for all selected tasks
 
 ### Changing the name of a download
 
@@ -52,4 +52,4 @@ Select the downloads for which you wish to change the options and hit return to 
  3. Type "f" to filter and then type "out" and hit return
  4. Hit 'e' to edit the cell and set it to whatever filename you wish.
  5. Press return to submit your changes.
- 6. When you return to the downloads page you should see the altered filenames.
+ 6. When you return to the downloads page you should see the altered filename(s).
