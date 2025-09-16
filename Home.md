@@ -1,6 +1,7 @@
 ### Basics
 
- - [Aria2TUI Quickstart](https://github.com/grimandgreedy/aria2tui/wiki/Quickstart)
+ - [Installation and Setup](https://github.com/grimandgreedy/aria2tui/wiki/Installation-and-Setup)
+ - [Quickstart](https://github.com/grimandgreedy/aria2tui/wiki/Quickstart) (keys)
  - [Download Management](https://github.com/grimandgreedy/aria2tui/wiki/Download-Management)
  - [Torrent Management](https://github.com/grimandgreedy/aria2tui/wiki/Torrent-Management)
  - [Managing Multiple Aria2c Daemons](https://github.com/grimandgreedy/aria2tui/wiki/Managing-Multiple-Aria2c-Daemons)
