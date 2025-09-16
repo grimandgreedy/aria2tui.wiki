@@ -1,3 +1,8 @@
+Basics
+ - [Aria2TUI Quickstart](https://github.com/grimandgreedy/aria2tui/wiki/Quickstart)
+ - [Download Management](https://github.com/grimandgreedy/aria2tui/wiki/Download-Management)
+
+
 Aria2TUI How-tos:
 
  - [Torrent Management](https://github.com/grimandgreedy/aria2tui/wiki/Torrent-Management)
