@@ -1,4 +1,4 @@
-## Adding downloads
+q## Adding downloads
 
 To add downloads simply go to the main menu and select "Add Download Tasks". You can add any links you wish to download with any options (key-value pairs separated by =) indented beneath.
 
@@ -43,6 +43,7 @@ Select the downloads for which you wish to change the options and hit return to 
  5. Press return to submit your changes.
  6. When you return to the downloads page you should see that the output directory has been changed for all selected tasks
 
+<div align="center"> <img src="assets/change_directory.gif" alt="themes" width="70%"> </div>
 ### Changing the name of a download
 
 **Note**: This will restart the download
