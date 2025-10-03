@@ -1,4 +1,4 @@
-q## Adding downloads
+## Adding downloads
 
 To add downloads simply go to the main menu and select "Add Download Tasks". You can add any links you wish to download with any options (key-value pairs separated by =) indented beneath.
 
@@ -33,24 +33,29 @@ The download options can be set when the download is added with indented key-val
 
 When you wish to set the same options for multiple downloads it is often easier to add the downloads and then change them all at once.
 
-Select the downloads for which you wish to change the options and hit return to go to the operations menu. You can either change the options in a Picker by changing the values for the given keys or you can change them in nvim by adding key-value pairs. Furthermore, you can change the options for each selected download task--i.e., you will set the options `n` times for `n` downloads--, or you can change the options for all selected tasks--i.e., you set the options once and they are applied to all selected download tasks.
+After selecting your desired downloads, open the operations menu and choose "Change Options...". You can modify options either within a Picker by adjusting the values for specific keys, or directly in Neovim by adding key-value pairs. Additionally, you have the option to set options individually for each selected download task (setting options `n` times for `n` downloads) or once for all selected tasks, applying the settings to every selected download.
+
+
 
 ### Changing the download directory
- 1. Select the downloads for which you wish to alter the download directory and hit enter
- 2. Select "Change Options Picker (For all selcted)"
- 3. Type "f" to filter and then type "dir" and hit return
- 4. Hit 'e' to edit the dir and set it to whatever you wish.
- 5. Press return to submit your changes.
- 6. When you return to the downloads page you should see that the output directory has been changed for all selected tasks
+ 1. Once you have selected the downloads choose "Change Options Picker (For each selcted)"
+ 2. Type "f" to filter and then type "dir" and hit return
+ 3. Hit 'e' to edit the dir cell and set it to your desired location.
+ 4. Press return to submit your changes.
+ 5. When you return to the downloads page you should see that the output directory has been changed for all selected tasks
 
-<div align="center"> <img src="assets/change_directory.gif" alt="themes" width="70%"> </div>
+<div align="center"> <img src="assets/change_directory.gif" alt="themes" width="100%"> </div>
+
+
+**Note**: If you edit in nvim missing key/value pairs will be ignored. So if you want to change the dir of multiple downloads, then select "Change Options Picker (For all selected)", select all of the text and simply replace it with, say, `dir=~/folder222/`.
+
+
+
 ### Changing the name of a download
 
 **Note**: This will restart the download
-
- 1. Select the downloads for which you wish to alter the download directory and hit enter
- 2. Select "Change Options Picker (For each selcted)"
- 3. Type "f" to filter and then type "out" and hit return
- 4. Hit 'e' to edit the cell and set it to whatever filename you wish.
- 5. Press return to submit your changes.
- 6. When you return to the downloads page you should see the altered filename(s).
+ 1. Once you have selected the downloads choose "Change Options Picker (For each selcted)"
+ 2. Type "f" to filter and then type "out" and hit return
+ 3. Hit 'e' to edit the cell and set it to whatever filename you wish.
+ 4. Press return to submit your changes.
+ 5. When you return to the downloads page you should see the altered filename(s).
