@@ -27,6 +27,8 @@ The wizard will ask for:
 
 When you click save it will automatically generate a config file at `~/.config/aria2tui/config.toml` and start the app loop.
 
+.
+If you have entered your token correctly, this should be enough to get you started. You can either read the advanced configuration options or move on to [Downloaad Management](https://github.com/grimandgreedy/aria2tui/wiki/Download-Management)
 
 ---
 
@@ -131,31 +133,29 @@ aria2_config_path = ""
 #### Control Commands
 **I recommend using services to manage multiple instances of aria2c**: [see here](https://github.com/grimandgreedy/aria2tui/wiki/Manage-aria2c-with-Systemd)
 
-- **`startup_commands`**: Commands to start aria2c (executed when you choose "Start" in menu)
-- **`restart_commands`**: Commands to restart aria2c (executed when you choose "Restart" in menu)
-- **`aria2_config_path`**: Path to aria2.conf (opened when you choose "Edit Config" in menu)
+- `startup_commands`: Commands to start aria2c (executed when you choose "Start" in menu)
+- `restart_commands`: Commands to restart aria2c (executed when you choose "Restart" in menu)
+- `aria2_config_path`: Path to aria2.conf (opened when you choose "Edit Config" in menu)
 
 #### File Management
-- **`terminal_file_manager`**: Terminal-based file manager (runs in same window, blocks aria2tui)
-- **`gui_file_manager`**: GUI file manager (runs in separate process)
-- **`launch_command`**: Command used to open downloaded files
-
-**Note**: The "Open file(s) (grouped)" option requires `gio` and `xdg-mime` regardless of launch_command setting.
+- `terminal_file_manager`: Terminal-based file manager (runs in same window, blocks aria2tui)
+- `gui_file_manager`: GUI file manager (runs in separate process)
+- `launch_command`: Command used to open downloaded files
 
 #### Timers
-- **`global_stats_timer`**: How often to refresh global statistics (seconds)
-- **`refresh_timer`**: How often to refresh download data (seconds)
+- `global_stats_timer`: How often to refresh global statistics (seconds)
+- `refresh_timer`: How often to refresh download data (seconds)
 
 #### Navigation
-- **`paginate`**:
+- `paginate`:
   - `false`: Scroll through downloads smoothly
   - `true`: Navigate page-by-page
 
 ### `[appearance]`
 
-- **`theme`**: Color scheme. Go through the themes in the app (`th<Ret>) and select the one you prefer.
-- **`show_right_pane_default`**: Whether to show the info pane on startup
-- **`right_pane_default_index`**: Which info tab to show first
+- `theme`: Color scheme. Go through the themes in the app (`th<Ret>) and select the one you prefer.
+- `show_right_pane_default`: Whether to show the info pane on startup
+- `right_pane_default_index`: Which info tab to show first
   - `0`: Download Files (info)
   - `1`: Speed Graph
   - `2`: Progress Graph

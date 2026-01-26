@@ -4,19 +4,8 @@ Downloads can be added from the main menu.
 
 1. **Main Menu::Add Download**: A simple form to enter the download info and set basic options
 1. **Main Menu::Batch Add Downloads**: This will open nvim to allow you to specify as many downloads as you like with whatever config options that you like
-3. From your browser (see below)
+3. From your **browser** (most common, see below)
 
-
-Sample input file example for batch adding downloads:
-```
-https://docs.python.org/3/_static/py.svg
-    pythonlogo.svg
-    dir=/home/user/Pictures
-    pause=true
-    user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 16_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.5 Mobile/15E148 Safari/604.1
-```
-
-Note: This is very useful for scraping sites with scripts. Simply restructure your scripts so that they copy to the clipboard in this format---or have your scripts send them straight to aria2c.
 
 
 The full list of options that can be seen [here](https://aria2.github.io/manual/en/html/aria2c.html#input-file).
@@ -32,6 +21,21 @@ These are my go-to aria2c extensions for adding downloads from a browser:
 **Chrome**
  - Aria2 Integration [store](https://chromewebstore.google.com/detail/aria2-integration/hnenidncmoeebipinjdfniagjnfjbapi) [github](https://github.com/baptistecdr/aria2-extensions)
  - Aria2 Explorer [store](https://chromewebstore.google.com/detail/aria2-explorer/mpkodccbngfoacfalldjimigbofkhgjn) [github](https://github.com/alexhua/Aria2-Explorer)
+
+## Batch adding
+
+Sample input file example for batch adding downloads:
+```
+https://docs.python.org/3/_static/py.svg
+    pythonlogo.svg
+    dir=/home/user/Pictures
+    pause=true
+    user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 16_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.5 Mobile/15E148 Safari/604.1
+```
+
+One nice thing about this method is that you can just dump a bunch of links into the file and have them download.
+
+Note: This is very useful for scraping sites with scripts. Simply restructure your scripts so that they copy to the clipboard in this format---or have your scripts send them straight to aria2c.
 
 ## Changing download options
 
