@@ -19,7 +19,14 @@ magnet:?xt=urn:btih:...
 
 From the DL Files Info pane (press ' to open the pane, " to cycle through available panes) you can see a listing of the torrent files. The files which are to be downloaded are prefixed with [*] and those that are to be skipped are prefixed with [ ].
 
+<img width="800" alt="DL Files Pane" src="https://github.com/user-attachments/assets/a9703593-06bd-401d-92fb-625cf011709e" />
+
+
+
 To see the full listing of files you can select the download task and then choose "DL Info: Files" from the operations menu.
+
+<img width="800" alt="Select Torrent Files" src="https://github.com/user-attachments/assets/c1f2be12-3a47-41f1-9c57-1c6d5431b013" />
+
 
 ## Skipping files
 
