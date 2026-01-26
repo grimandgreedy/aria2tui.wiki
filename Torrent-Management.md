@@ -1,7 +1,14 @@
 ## Adding Torrents
-To add torrents to aria2c via aria2tui you can do either of the following...
+To add torrents you can:
 
-  - Select "Add Download Tasks" from the main menu and then insert magnet links and/or paths to torrent files on your system.
+1. **Add from the browser**: [set aria2tui as the default magnet link handler](https://github.com/grimandgreedy/aria2tui/wiki/Default-Magnet-Link-Opener)
+2. **Main Menu::Add torrent file**: select a torrent file from the main menu
+3. **Main Menu::Add download**: Add a magnet link in the normal download form
+4. **Main Menu::Batch add downloads**: Paste magnet links and/or file paths into neovim buffer and set options
+
+### Batch adding
+
+Magnet links and files can be batch added just like direct downloads. Note that bittorent downloads have different options that can be set in aria2c.
 
 ```
 magnet:?xt=urn:btih:...
@@ -10,14 +17,13 @@ magnet:?xt=urn:btih:...
 /home/user/file.torrent
 ```
 
- - Select "Add Torrents (file picker)" from the main menu and select torrent files using `yazi`.
 
-
-**See also**: [Making Aria2c the Default Magnet Link Opener](https://github.com/grimandgreedy/aria2tui/wiki/Default-Magnet-Link-Opener).
+**See**: [Making Aria2c the Default Magnet Link Opener](https://github.com/grimandgreedy/aria2tui/wiki/Default-Magnet-Link-Opener).
 
 ## Inspecting torrent files
 
-From the DL Files Info pane (press ' to open the pane, " to cycle through available panes) you can see a listing of the torrent files. The files which are to be downloaded are prefixed with [*] and those that are to be skipped are prefixed with [ ].
+From the DL Files Info pane (press `'` to open the pane, `"` to cycle through available panes) you can see a listing of the torrent files. The files which are to be downloaded are prefixed with `[*]` and those that are to be skipped are prefixed with `[ ]`.
+
 
 <img width="800" alt="DL Files Pane" src="https://github.com/user-attachments/assets/a9703593-06bd-401d-92fb-625cf011709e" />
 
