@@ -8,7 +8,6 @@ Downloads can be added from the main menu.
 
 
 
-The full list of options that can be seen [here](https://aria2.github.io/manual/en/html/aria2c.html#input-file).
 
 ### Browser extensions
 
@@ -32,6 +31,8 @@ https://docs.python.org/3/_static/py.svg
     pause=true
     user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 16_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.5 Mobile/15E148 Safari/604.1
 ```
+
+The full list of options that can be seen [here](https://aria2.github.io/manual/en/html/aria2c.html#input-file).
 
 One nice thing about this method is that you can just dump a bunch of links into the file and have them download.
 
