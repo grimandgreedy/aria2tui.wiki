@@ -22,7 +22,7 @@ These are my go-to aria2c extensions for adding downloads from a browser:
  - Aria2 Integration [store](https://chromewebstore.google.com/detail/aria2-integration/hnenidncmoeebipinjdfniagjnfjbapi) [github](https://github.com/baptistecdr/aria2-extensions)
  - Aria2 Explorer [store](https://chromewebstore.google.com/detail/aria2-explorer/mpkodccbngfoacfalldjimigbofkhgjn) [github](https://github.com/alexhua/Aria2-Explorer)
 
-## Batch adding
+j## Batch adding
 
 Sample input file example for batch adding downloads:
 ```

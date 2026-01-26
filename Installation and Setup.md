@@ -12,7 +12,7 @@ Install aria2tui using pip:
 python -m pip install aria2tui
 ```
 
-### First Run
+### Startup Wizard
 
 When you run `aria2tui` for the first time, a startup wizard will guide you through the initial setup:
 
@@ -27,12 +27,12 @@ The wizard will ask for:
 
 When you click save it will automatically generate a config file at `~/.config/aria2tui/config.toml` and start the app loop.
 
-.
+
 If you have entered your token correctly, this should be enough to get you started. You can either read the advanced configuration options or move on to [Downloaad Management](https://github.com/grimandgreedy/aria2tui/wiki/Download-Management)
 
 ---
 
-## Configuration
+## Advanced Configuration
 
 Your config file is located at `~/.config/aria2tui/config.toml`.
 
