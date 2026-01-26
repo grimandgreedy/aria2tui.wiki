@@ -129,7 +129,7 @@ aria2_config_path = ""
 - **`name`**: (instances only) Display name for this connection
 
 #### Control Commands
-**I recommend using services to manage multiple instances of aria2c**: [see here](./Manage aria2c with Systemd.md)
+**I recommend using services to manage multiple instances of aria2c**: [see here](https://github.com/grimandgreedy/aria2tui/wiki/Manage-aria2c-with-Systemd)
 
 - **`startup_commands`**: Commands to start aria2c (executed when you choose "Start" in menu)
 - **`restart_commands`**: Commands to restart aria2c (executed when you choose "Restart" in menu)
