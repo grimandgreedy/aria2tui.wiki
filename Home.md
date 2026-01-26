@@ -1,4 +1,5 @@
 ### Basics
+Prereqs: (aria2c setup)[https://github.com/grimandgreedy/aria2tui/wiki/aria2c-setup]
 
  - [Installation and Setup](https://github.com/grimandgreedy/aria2tui/wiki/Installation-and-Setup)
  - [Quickstart](https://github.com/grimandgreedy/aria2tui/wiki/Quickstart)
