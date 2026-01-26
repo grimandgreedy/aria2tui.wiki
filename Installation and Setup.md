@@ -27,6 +27,7 @@ The wizard will ask for:
 
 When you click save it will automatically generate a config file at `~/.config/aria2tui/config.toml` and start the app loop.
 
+
 ---
 
 ## Configuration
@@ -42,18 +43,16 @@ For a single aria2c connection, your config will look like this:
 ##        Aria2TUI Configuration File
 ####################################################
 
-# Define aria2 instances
-# Each instance connects to a different aria2c daemon
-# You can add more instances by copying the [[instances]] block
-
 [[instances]]
 name = "Default"
 url = "http://localhost"
 port = "6800"
 token = "1234"
+
 # Used for starting and restarting aria2c from within aria2tui
 startup_commands = ["aria2c"]
 restart_commands = ["pkill aria2c", "sleep 1", "aria2c"]
+
 # Used when "Edit Config" option is chosen in the main menu
 aria2_config_path = "~/.config/aria2/aria2.conf"
 
@@ -123,8 +122,6 @@ aria2_config_path = ""
 
 ## Configuration Sections
 
-### `[general]` or `[[instances]]`
-
 #### Connection Settings
 - **`url`**: Base URL of the aria2c RPC server
 - **`port`**: RPC port number (must match aria2c's `rpc-listen-port`)
@@ -132,7 +129,7 @@ aria2_config_path = ""
 - **`name`**: (instances only) Display name for this connection
 
 #### Control Commands
-**I recommend using services to manage multiple instances of aria2c**: (see here)[./Manage aria2c with Systemd.md]
+**I recommend using services to manage multiple instances of aria2c**: [see here](./Manage aria2c with Systemd.md)
 
 - **`startup_commands`**: Commands to start aria2c (executed when you choose "Start" in menu)
 - **`restart_commands`**: Commands to restart aria2c (executed when you choose "Restart" in menu)
