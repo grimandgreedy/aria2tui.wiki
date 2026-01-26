@@ -83,7 +83,7 @@ right_pane_default_index = 0
 
 ### Multiple Instance Configuration
 
-Connect to multiple aria2c daemons simultaneously using the `[[instances]]` array:
+Aria2TUI can connect to multiple running aria2c daemons simultaneously by accessing the daemon-specific config values from each element of the `[[instances]]` array:
 
 ```toml
 [[instances]]
@@ -117,20 +117,6 @@ token = "secret123"
 startup_commands = [""]
 restart_commands = [""]
 aria2_config_path = ""
-
-[general]
-# File managers (shared across all instances)
-terminal_file_manager = "yazi"
-gui_file_manager = "kitty yazi"
-
-# Refresh intervals
-global_stats_timer = 1
-refresh_timer = 2
-
-[appearance]
-theme = 3
-show_right_pane_default = false
-right_pane_default_index = 0
 ```
 
 ---
